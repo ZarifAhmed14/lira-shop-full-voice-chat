@@ -1,0 +1,40 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+.env
+logs/*.csv
+reports/*.pdf
+
+# Node / Frontend
+node_modules/
+dist/
+.env
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
+
+# OS files
+Thumbs.db
+Desktop.ini
+# Environments
+.venv/
+
+# Node
+**/node_modules/
+frontend/dist/
+
+# Logs and temp audio
+project/logs/
+frontend/public/audio/
+
+# Reports and generated media
+project/*.pdf
+project/*.mp3
+project/*.webm
+project/*.csv
+
+# OS/editor
+.DS_Store

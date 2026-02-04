@@ -1,0 +1,172 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* stylelint-disable-next-line at-rule-no-unknown */
+@tailwind base;
+/* stylelint-disable-next-line at-rule-no-unknown */
+@tailwind components;
+/* stylelint-disable-next-line at-rule-no-unknown */
+@tailwind utilities;
+
+/* Lira Cosmetics Design System - Premium Beauty Aesthetic */
+
+@layer base {
+  :root {
+    /* Core Colors - Soft Rose Palette */
+    --background: 0 0% 98%;
+    /* Off-white #FAFAFA */
+    --foreground: 195 12% 21%;
+    /* Charcoal #2D3436 */
+
+    --card: 0 0% 100%;
+    --card-foreground: 195 12% 21%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 195 12% 21%;
+
+    /* Primary - Soft Rose */
+    --primary: 340 60% 94%;
+    /* #F8E8EE */
+    --primary-foreground: 195 12% 21%;
+
+    /* Secondary - Dusty Pink */
+    --secondary: 348 40% 81%;
+    /* #E8B4BC */
+    --secondary-foreground: 195 12% 21%;
+
+    /* Accent - Rose Gold */
+    --accent: 352 29% 59%;
+    /* #B76E79 */
+    --accent-foreground: 0 0% 100%;
+
+    /* Muted */
+    --muted: 340 30% 96%;
+    --muted-foreground: 195 8% 45%;
+
+    /* Success - Sage Green */
+    --success: 180 35% 76%;
+    /* #A8DADC */
+    --success-foreground: 195 12% 21%;
+
+    /* Destructive */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Borders */
+    --border: 204 19% 91%;
+    /* #E1E8ED */
+    --input: 204 19% 91%;
+    --ring: 352 29% 59%;
+
+    --radius: 0.75rem;
+
+    /* Chat specific */
+    --chat-user: 352 29% 59%;
+    --chat-user-foreground: 0 0% 100%;
+    --chat-ai: 0 0% 100%;
+    --chat-ai-foreground: 195 12% 21%;
+
+    /* Gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(340, 60%, 94%) 0%, hsl(0, 0%, 100%) 100%);
+    --gradient-rose: linear-gradient(180deg, hsl(340, 60%, 94%) 0%, hsl(348, 40%, 91%) 100%);
+    --gradient-accent: linear-gradient(135deg, hsl(352, 29%, 59%) 0%, hsl(348, 40%, 71%) 100%);
+
+    /* Shadows */
+    --shadow-soft: 0 4px 20px -4px hsl(352 29% 59% / 0.15);
+    --shadow-medium: 0 8px 30px -8px hsl(352 29% 59% / 0.2);
+    --shadow-card: 0 2px 12px -2px hsl(195 12% 21% / 0.08);
+
+    /* Sidebar */
+    --sidebar-background: 340 60% 97%;
+    --sidebar-foreground: 195 12% 21%;
+    --sidebar-primary: 352 29% 59%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 340 40% 94%;
+    --sidebar-accent-foreground: 195 12% 21%;
+    --sidebar-border: 204 19% 91%;
+    --sidebar-ring: 352 29% 59%;
+  }
+
+  .dark {
+    --background: 195 20% 10%;
+    --foreground: 340 30% 96%;
+
+    --card: 195 18% 14%;
+    --card-foreground: 340 30% 96%;
+
+    --popover: 195 18% 14%;
+    --popover-foreground: 340 30% 96%;
+
+    --primary: 340 40% 85%;
+    --primary-foreground: 195 12% 21%;
+
+    --secondary: 348 30% 35%;
+    --secondary-foreground: 340 30% 96%;
+
+    --accent: 352 35% 55%;
+    --accent-foreground: 0 0% 100%;
+
+    --muted: 195 15% 20%;
+    --muted-foreground: 340 20% 70%;
+
+    --success: 180 30% 40%;
+    --success-foreground: 0 0% 100%;
+
+    --destructive: 0 62% 40%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 195 15% 25%;
+    --input: 195 15% 25%;
+    --ring: 352 35% 55%;
+
+    --sidebar-background: 195 18% 12%;
+    --sidebar-foreground: 340 30% 96%;
+    --sidebar-primary: 352 35% 55%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 195 15% 18%;
+    --sidebar-accent-foreground: 340 30% 96%;
+    --sidebar-border: 195 15% 25%;
+    --sidebar-ring: 352 35% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Inter', sans-serif;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: 'Playfair Display', serif;
+  }
+}
+
+@layer components {
+  .gradient-hero {
+    background: linear-gradient(135deg, hsl(340, 60%, 94%) 0%, hsl(0, 0%, 100%) 100%);
+  }
+
+  .gradient-accent {
+    background: linear-gradient(135deg, hsl(352, 29%, 59%) 0%, hsl(348, 40%, 71%) 100%);
+  }
+
+  .shadow-soft {
+    box-shadow: 0 4px 20px -4px hsl(352 29% 59% / 0.15);
+  }
+
+  .shadow-medium {
+    box-shadow: 0 8px 30px -8px hsl(352 29% 59% / 0.2);
+  }
+
+  .shadow-card {
+    box-shadow: 0 2px 12px -2px hsl(195 12% 21% / 0.08);
+  }
+}
